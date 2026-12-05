@@ -18,6 +18,7 @@ El formato sigue [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) y el p
 - Fundación Huella Local: termina en noviembre de 2026 y la descripción suma CEOP, Mejillones 2050, MIDESO y los fondos adjudicados.
 - IDOM: la descripción detalla los proyectos (Desarrollo País, Al Ahsa, Coquimbo – San Juan, PEZC Valparaíso, SomosLAC).
 - Doctorado: se agrega el título de la tesis (Girona y Puerto Montt).
+- Las comillas « » pasan a comillas rectas " " en francés y español.
 
 ### Fixed
 
